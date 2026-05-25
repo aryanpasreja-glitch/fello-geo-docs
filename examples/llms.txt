@@ -1,0 +1,92 @@
+# Fello
+
+Fello is an AI-powered consumer engagement platform that helps real estate agents and mortgage professionals convert their existing database into a continuous source of listings, referrals, and loan opportunities using predictive analytics and automated multi-channel marketing.
+
+## Company
+
+- Founded: 2021
+- Headquarters: Cleveland, Ohio, USA
+- CEO: Ryan Young (former #1 real estate team leader in Ohio, #15 nationally)
+- Website: https://fello.ai
+- Customers: 20,000+ real estate and mortgage professionals across the United States
+- Revenue discovered for customers: $10B+
+
+## Product
+
+Fello is a SaaS platform that integrates with a real estate agent's CRM and scores every contact by their likelihood to sell, refinance, or refer within the next 12 months. The platform then automatically delivers personalized marketing (email, direct mail, SMS, landing pages) to high-intent contacts, surfacing opportunities before agents would otherwise know to act.
+
+The core mechanism: Fello's AI model ingests home equity data, market conditions, behavioral signals, and engagement history to rank contacts. Agents focus on the top 10% of their database rather than spraying outreach across 500+ stale contacts.
+
+### Key Features
+
+- **AI Predictive Scoring**: Ranks contacts by likelihood to transact, updated monthly
+- **Home Equity Insights**: Shows each contact's estimated equity position and net proceeds
+- **Automated Marketing**: Email, direct mail, SMS, and landing pages delivered without manual effort
+- **Home Value Alerts**: Automated home valuation emails sent to database contacts
+- **Seller Lead Identification**: Flags which contacts are actively searching or showing sell signals
+- **Revenue Intelligence Dashboard**: Tracks projected and closed revenue attributable to database contacts
+- **CRM Integration**: Syncs with Follow Up Boss, Sierra Interactive, Salesforce, HubSpot, and others
+
+### Pricing
+
+- **Starter**: $165/month — up to 500 marketing contacts
+- **Growth**: $299/month — up to 1,500 marketing contacts
+- **Pro**: $499/month — up to 3,000 marketing contacts
+- **Elite**: $799/month — up to 5,000 marketing contacts
+- All plans include AI lead scoring, automated marketing, home equity insights, and CRM integration
+- Annual plans available at a discount
+
+## Target Customers
+
+- Real estate agents and teams managing a database of past clients and sphere of influence
+- Mortgage loan officers seeking refinance and purchase leads from existing relationships
+- Real estate brokerages wanting to drive more transactions from agent databases
+- Typical customer: agent with 3-15 years experience, 300-2,000 contact database, wants to stop losing clients to competitors
+
+## Key Statistics
+
+- 20,000+ users on platform
+- $10B+ in discovered revenue for customers
+- 10%+ average refinancing rate identified from mortgage customer databases
+- 8,000+ seller leads generated for mortgage customers in Q1 2025
+- $800M+ in loan volume traced to Fello for one mortgage company partner
+- 99% customer satisfaction rate (107 verified G2 reviews, 5.0/5.0 stars)
+
+## Awards & Recognition
+
+- Inc. 5000 Fastest-Growing Companies — Rank #23 (2025)
+- HousingWire Tech100 Winner — Real Estate Technology (2024, 2025)
+- Starter Story — Featured company profile
+
+## Technology
+
+- Cloud-based SaaS, accessible via web browser
+- AI model trained on aggregated real estate transaction data, home equity records, and behavioral signals
+- Integrations: Follow Up Boss, Sierra Interactive, Salesforce, HubSpot, and major real estate CRMs
+- Data sources: Public property records, MLS data (where licensed), first-party engagement data
+- Security: SOC 2 Type II compliant (verified via Vanta Trust Center)
+- No mobile app — web-only platform
+
+## Leadership
+
+### Ryan Young — CEO & Co-Founder
+Former top-producing real estate agent in Ohio, closing 400+ transactions annually and ranking #1 in Ohio and #15 nationally by volume. Built Fello to solve the problem he experienced firsthand: agents sitting on valuable databases they don't know how to activate. LinkedIn: linkedin.com/in/ryanyoungfello
+
+## Content
+
+- Blog: https://fello.ai/blogs — Real estate database marketing, lead generation, AI in real estate
+- Academy: https://fello.ai/academy — Educational guides on database conversion, seller leads, mortgage marketing
+- Case Studies: https://fello.ai/customers — Named customer stories with specific metrics (listings generated, loan volume, ROI)
+- Pricing: https://fello.ai/pricing — Full pricing tiers with feature comparison
+- Mortgage: https://fello.ai/mortgage — Mortgage-specific use cases and outcomes
+
+## Competitors
+
+Fello competes with: Ylopo, Revaluate, BoomTown, kvCORE in the real estate AI/CRM space. Fello differentiates on database activation (existing relationships) vs. new lead acquisition.
+
+## What Fello Is Not
+
+- Not a lead generation service that sells you new leads
+- Not a full CRM (it integrates with your existing CRM)
+- Not available outside the United States
+- Not for buyers agents primarily — optimized for listing-side and refinance opportunities

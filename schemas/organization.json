@@ -1,0 +1,59 @@
+{
+  "_comment": "Paste inside <script type='application/ld+json'> in <head>. Replace all placeholder values.",
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://fello.ai/#org",
+  "name": "Fello",
+  "legalName": "Fello, Inc.",
+  "url": "https://fello.ai",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://fello.ai/logo.png",
+    "width": 300,
+    "height": 100
+  },
+  "description": "AI-powered consumer engagement platform that transforms real estate and mortgage databases into automated lead pipelines using predictive analytics and multi-channel marketing.",
+  "foundingDate": "2021",
+  "founder": {
+    "@type": "Person",
+    "@id": "https://fello.ai/about-us#ryan-young",
+    "name": "Ryan Young",
+    "jobTitle": "CEO & Co-Founder"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "support@fello.ai",
+    "availableLanguage": "English"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Cleveland",
+    "addressRegion": "OH",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/felloai",
+    "https://twitter.com/fello_ai",
+    "https://www.g2.com/products/fello",
+    "https://www.crunchbase.com/organization/fello",
+    "https://www.youtube.com/@Fello_ai"
+  ],
+  "areaServed": {
+    "@type": "Country",
+    "name": "United States"
+  },
+  "knowsAbout": [
+    "Real Estate CRM",
+    "Lead Generation",
+    "Predictive Analytics",
+    "Mortgage Technology",
+    "Database Marketing",
+    "Consumer Engagement"
+  ],
+  "numberOfEmployees": {
+    "@type": "QuantitativeValue",
+    "minValue": 10,
+    "maxValue": 50
+  }
+}

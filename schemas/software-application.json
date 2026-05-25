@@ -1,0 +1,42 @@
+{
+  "_comment": "Add to homepage <head> alongside Organization schema. Stack multiple <script type='application/ld+json'> blocks — this is valid.",
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://fello.ai/#software",
+  "name": "Fello",
+  "url": "https://fello.ai",
+  "description": "AI-powered consumer engagement platform that transforms real estate and mortgage databases into sales engines using predictive analytics, automated marketing, and revenue intelligence.",
+  "applicationCategory": "BusinessApplication",
+  "applicationSubCategory": "Real Estate CRM",
+  "operatingSystem": "Web",
+  "inLanguage": "en-US",
+  "offers": {
+    "@type": "AggregateOffer",
+    "lowPrice": "165",
+    "highPrice": "799",
+    "priceCurrency": "USD",
+    "offerCount": "4"
+  },
+  "featureList": [
+    "AI-Powered Lead Scoring",
+    "Home Equity Insights",
+    "Predictive Analytics",
+    "Automated Multi-Channel Marketing",
+    "CRM Integration",
+    "Revenue Intelligence Dashboard",
+    "Home Value Alerts",
+    "Seller Lead Identification"
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "107",
+    "bestRating": "5",
+    "worstRating": "1",
+    "ratingCount": "107"
+  },
+  "author": {
+    "@type": "Organization",
+    "@id": "https://fello.ai/#org"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "_comment": "Add to any page with Q&A content. Each acceptedAnswer.text must be a complete standalone answer — AI extracts these verbatim for citations.",
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Fello?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fello is an AI-powered consumer engagement platform that helps real estate agents and mortgage professionals convert their existing database into a continuous source of listings, referrals, and loans using predictive analytics and automated multi-channel marketing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does Fello cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fello plans start at $165/month for up to 500 marketing contacts and go up to $799/month for up to 5,000 contacts. All plans include AI lead scoring, home equity insights, automated marketing campaigns, and CRM integrations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What CRMs does Fello integrate with?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fello integrates with Follow Up Boss, Sierra Interactive, Salesforce, HubSpot, and other major real estate CRMs. Integrations are available on all plans."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does Fello identify which contacts are ready to sell?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fello uses an AI predictive scoring model trained on behavioral signals, home equity data, market conditions, and engagement patterns to rank contacts by their likelihood to list within 12 months. The model updates scores monthly as new data becomes available."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I upgrade or downgrade my Fello plan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, you can upgrade or downgrade your Fello plan at any time. Plan changes take effect at the start of the next billing cycle."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a marketing contact in Fello?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A marketing contact is any contact in your Fello database who is enrolled in at least one automated marketing campaign. Contacts you import but do not enroll in campaigns do not count toward your plan limit."
+      }
+    }
+  ]
+}

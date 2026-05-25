@@ -1,0 +1,43 @@
+{
+  "_comment": "Add one Product block per pricing tier on the pricing page. Repeat this structure for each plan.",
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Fello Starter",
+  "description": "AI-powered lead scoring, home equity insights, and automated marketing for real estate agents with up to 500 contacts.",
+  "brand": {
+    "@type": "Organization",
+    "@id": "https://fello.ai/#org"
+  },
+  "category": "Real Estate Software",
+  "offers": {
+    "@type": "Offer",
+    "name": "Fello Starter Monthly",
+    "price": "165",
+    "priceCurrency": "USD",
+    "billingIncrement": "month",
+    "priceValidUntil": "2027-01-01",
+    "availability": "https://schema.org/InStock",
+    "url": "https://fello.ai/pricing",
+    "seller": {
+      "@type": "Organization",
+      "@id": "https://fello.ai/#org"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Marketing Contacts",
+      "value": "500"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "AI Lead Scoring",
+      "value": "Included"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "CRM Integration",
+      "value": "Included"
+    }
+  ]
+}

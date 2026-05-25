@@ -1,0 +1,31 @@
+{
+  "_comment": "Add to About page and author bio pages. The @id anchor must match the @id used in BlogPosting.author and Organization.founder.",
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://fello.ai/about-us#ryan-young",
+  "name": "Ryan Young",
+  "jobTitle": "CEO & Co-Founder",
+  "description": "Ryan Young is the CEO and co-founder of Fello. Prior to founding Fello, Ryan led one of Ohio's top real estate teams, closing 400+ transactions annually and ranking #1 in the state and #15 nationally by volume.",
+  "image": "https://fello.ai/ryan-young-headshot.jpg",
+  "url": "https://fello.ai/about-us",
+  "email": "ryan@fello.ai",
+  "worksFor": {
+    "@type": "Organization",
+    "@id": "https://fello.ai/#org"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/in/ryanyoungfello",
+    "https://twitter.com/ryanyoung"
+  ],
+  "knowsAbout": [
+    "Real Estate Technology",
+    "Lead Generation",
+    "Predictive Analytics",
+    "Database Marketing",
+    "Real Estate Sales"
+  ],
+  "alumniOf": {
+    "@type": "Organization",
+    "name": "RE/MAX"
+  }
+}

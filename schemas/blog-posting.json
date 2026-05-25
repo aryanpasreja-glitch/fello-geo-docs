@@ -1,0 +1,44 @@
+{
+  "_comment": "Add to every blog post and article page. The author @id must point to an existing Person entity. Never use 'Admin' as the author name.",
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Why Your Real Estate Database Isn't Driving Repeat Business",
+  "description": "Most real estate agents have 500+ contacts and generate fewer than 5 referrals per year from their database. Here's why — and how AI predictive scoring changes that equation.",
+  "url": "https://fello.ai/blogs/why-your-real-estate-database-isnt-driving-repeat-business",
+  "datePublished": "2026-02-23",
+  "dateModified": "2026-04-10",
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://fello.ai/blog-hero.jpg",
+    "width": 1200,
+    "height": 630
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://fello.ai/about-us#ryan-young",
+    "name": "Ryan Young"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://fello.ai/#org",
+    "name": "Fello",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://fello.ai/logo.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://fello.ai/blogs/why-your-real-estate-database-isnt-driving-repeat-business"
+  },
+  "articleBody": "First 200 characters of article content for AI extraction...",
+  "keywords": [
+    "real estate database",
+    "repeat business",
+    "lead generation",
+    "predictive analytics",
+    "CRM"
+  ],
+  "wordCount": 1500,
+  "inLanguage": "en-US"
+}
